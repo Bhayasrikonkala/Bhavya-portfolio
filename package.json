@@ -1,0 +1,10 @@
+{
+  "name": "bhavya-sri-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website of Bhavya Sri Konkala",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  }
+}
